@@ -1,0 +1,17 @@
+@import "tailwindcss";
+body{background:#16423c;color:#14211f;font-family:'Bricolage Grotesque',system-ui,sans-serif;min-height:100vh}
+.ticket{background:#fffdf7;max-width:26rem;margin:8vh auto;padding:2rem;border-top:6px dashed #f2b134;border-radius:0 0 8px 8px}
+.field{display:block;width:100%;border:1px solid #9bb0ab;border-radius:6px;padding:.7rem;margin-top:.75rem}
+.btn{width:100%;background:#f2b134;font-weight:800;border-radius:6px;padding:.75rem;margin-top:1rem;cursor:pointer}
+@media print{body{background:#fff}.ticket{margin:0 auto;border:0}}
+body{background:radial-gradient(circle at top,#1d3b34,#0b1513 70%);font-family:'Bricolage Grotesque',system-ui,sans-serif}
+h1,h2{font-family:'Fraunces',Georgia,serif}
+.ticket{border:1px solid #d9b56d;border-radius:20px;box-shadow:0 24px 60px #0007}
+.field{border-radius:12px;border-color:#d8d2c2;background:#fff}
+.btn{border-radius:999px;background:linear-gradient(135deg,#f3d58c,#c99a3f);box-shadow:0 6px 16px #c99a3f55;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.ticket{max-width:30rem;margin:1rem auto;padding:1.25rem;background:#f6f2e8}
+.ticket h1{background:#102a24;color:#f3d58c;margin:-1.25rem -1.25rem 1rem;padding:1.4rem;border-radius:19px 19px 0 0}
+.ticket .text-center h1{margin:0;background:none;color:#102a24}
+.ticket section{background:#fff;border:0;border-radius:18px;padding:1rem;box-shadow:0 8px 22px #0000001a}
+.ticket a.underline,.ticket button.underline{text-decoration:none;display:inline-block;background:#14332c;color:#f3d58c;border-radius:999px;padding:.4rem .9rem;margin:.2rem}
